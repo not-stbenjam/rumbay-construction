@@ -21,24 +21,28 @@
   <body>
 
     <!-- Navigation -->
-    <nav class="navbar fixed-top navbar-expand-lg fixed-top">
+    <nav class="navbar fixed-top navbar-expand-lg">
       <div class="container">
-        <div> 
-          <a class="navbar-brand" href="index.html"><h1 style="font-family: sans-serif; font-weight: bold;"><img src="/images/logo.png" width="15%" height="15%"> Rumbay Construction</h1></a>
-          <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div id="navbarResponsive">
-            <ul class="navbar-nav mr-auto">
-              <li class="nav-item">
-                <a class="nav-link" href="portfolio.html">Portfolio</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact</a>
-              </li>
-            </ul>
-          </div>
+        <a class="navbar-brand" href="index.html">
+          <h1><img src="images/logo.png" width="50" height="50" alt="Rumbay Construction Logo"> Rumbay Construction</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="portfolio.html">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
         </div>
+      </div>
     </nav>
 
     <header>
@@ -51,27 +55,26 @@
         </ol>
         <div class="carousel-inner" role="listbox">
           <!-- Slide One - Set the background image for this slide in the line below -->
-          <div class="carousel-item active" style="background-image: url('/images/roofing.jpg')">
-            <div class="carousel-caption d-none d-md-block">
-              <h3>Roofing</h3>
+          <div class="carousel-item active" style="background-image: url('images/roofing.jpg')">
+            <div class="carousel-caption d-md-block">
+              <h3>Expert Roofing Services</h3>
             </div>
           </div>
-          <div class="carousel-item" style="background-image:
-          url('/images/2019/kitchen/2.jpg')">
-            <div class="carousel-caption d-none d-md-block">
-              <h3>Remodeling</h3>
+          <div class="carousel-item" style="background-image: url('images/2019/kitchen/2.jpg')">
+            <div class="carousel-caption d-md-block">
+              <h3>Kitchen & Bath Remodeling</h3>
             </div>
           </div>
           <!-- Slide Two - Set the background image for this slide in the line below -->
-          <div class="carousel-item" style="background-image: url('/images/remodel.jpg')">
-            <div class="carousel-caption d-none d-md-block">
-              <h3>Carpentry</h3>
+          <div class="carousel-item" style="background-image: url('images/remodel.jpg')">
+            <div class="carousel-caption d-md-block">
+              <h3>Quality Carpentry Work</h3>
             </div>
           </div>
           <!-- Slide Three - Set the background image for this slide in the line below -->
-          <div class="carousel-item" style="background-image: url('/images/deck.jpg')">
-            <div class="carousel-caption d-none d-md-block">
-              <h3>Decks</h3>
+          <div class="carousel-item" style="background-image: url('images/deck.jpg')">
+            <div class="carousel-caption d-md-block">
+              <h3>Custom Decks & Outdoor Spaces</h3>
             </div>
           </div>
         </div>
@@ -90,29 +93,34 @@
     <div class="container">
 
       <h1 class="my-4">Welcome to Rumbay Construction</h1>
+      <p class="lead text-center mb-5">Professional construction services for your home renovation needs. Quality craftsmanship and attention to detail in every project.</p>
 
       <hr>
 
       <!-- Call to Action Section -->
-      <div class="row mb-4">
-        <div class="col-md-4">
-          <a class="btn btn-lg btn-secondary btn-block" href="portfolio.html">View Projects</a>
+      <div class="row mb-4 justify-content-center">
+        <div class="col-md-4 mb-3">
+          <a class="btn btn-lg btn-secondary btn-block" href="portfolio.html">View Our Work</a>
         </div>
-        <div class="col-md 4">
-        </div>
-        <div class="col-md-4">
-          <a class="btn btn-lg btn-primary btn-block" href="contact.html">Contact us now</a>
+        <div class="col-md-4 mb-3">
+          <a class="btn btn-lg btn-primary btn-block" href="contact.html">Get a Free Quote</a>
         </div>
       </div>
 
     </div>
     <!-- /.container -->
     <!-- Footer -->
-    <footer class="py-5 bg-dark">
+    <footer class="py-5">
       <div class="container">
-        <p class="m-0 text-center text-white">Copyright &copy; Rumbay Construction</p>
-        <p class="m-0 text-center text-white"><b>HIC #:</b> 187450</p>
-        <p class="m-0 text-center text-white"><b>CSL #:</b> CS-110068</p>
+        <div class="row">
+          <div class="col-md-12">
+            <p class="m-0 text-center text-white mb-2">Copyright &copy; 2025 Rumbay Construction. All rights reserved.</p>
+            <div class="text-center">
+              <p class="d-inline-block mx-3 text-white mb-0"><b>HIC #:</b> 187450</p>
+              <p class="d-inline-block mx-3 text-white mb-0"><b>CSL #:</b> CS-110068</p>
+            </div>
+          </div>
+        </div>
       </div>
       <!-- /.container -->
     </footer>
