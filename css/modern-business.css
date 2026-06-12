@@ -128,22 +128,22 @@ a:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: 60px;
+  height: 60px;
   background: #fff;
-  border-radius: 8px;
+  border-radius: 10px;
   flex-shrink: 0;
 }
 
 .site-nav .brand-mark img {
-  width: 28px;
+  width: 46px;
   height: auto;
 }
 
 .site-nav .brand-text {
   font-family: 'Archivo', sans-serif;
   font-weight: 800;
-  font-size: 1.18rem;
+  font-size: 1.5rem;
   color: #fff;
   letter-spacing: 0;
   line-height: 1.1;
@@ -197,7 +197,7 @@ a:hover {
 
 @media (max-width: 575.98px) {
   .site-nav .brand-text {
-    font-size: 1.02rem;
+    font-size: 1.25rem;
   }
 }
 
@@ -781,21 +781,21 @@ a:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 54px;
+  height: 54px;
   background: #fff;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .site-footer .footer-brand .brand-mark img {
-  width: 24px;
+  width: 40px;
   height: auto;
 }
 
 .site-footer .footer-brand strong {
   font-family: 'Archivo', sans-serif;
   font-weight: 800;
-  font-size: 1.1rem;
+  font-size: 1.4rem;
   color: #fff;
 }
 
