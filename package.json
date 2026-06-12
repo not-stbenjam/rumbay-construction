@@ -1,29 +1,25 @@
 {
-    "title": "Modern Business",
-    "name": "startbootstrap-modern-business",
-    "version": "4.1.1",
-    "description": "A multipurpose HTML website template built with Bootstrap",
+    "title": "Rumbay Construction",
+    "name": "rumbay-construction",
+    "version": "1.0.0",
+    "description": "Static website for Rumbay Construction",
     "keywords": [
         "css",
         "sass",
         "html",
         "responsive",
-        "theme",
-        "template"
+        "construction",
+        "remodeling"
     ],
-    "homepage": "https://startbootstrap.com/template-overviews/modern-business",
+    "homepage": "https://stbenjam.github.io/rumbay-construction/",
     "bugs": {
-        "url": "https://github.com/BlackrockDigital/startbootstrap-modern-business/issues",
-        "email": "feedback@startbootstrap.com"
+        "url": "https://github.com/stbenjam/rumbay-construction/issues"
     },
     "license": "MIT",
-    "author": "Start Bootstrap",
-    "contributors": [
-        "David Miller (http://davidmiller.io/)"
-    ],
+    "author": "Rumbay Construction",
     "repository": {
         "type": "git",
-        "url": "https://github.com/BlackrockDigital/startbootstrap-modern-business.git"
+        "url": "https://github.com/stbenjam/rumbay-construction.git"
     },
     "dependencies": {
         "bootstrap": "4.1.2",
